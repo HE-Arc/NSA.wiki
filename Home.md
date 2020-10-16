@@ -1,7 +1,7 @@
 <h1 align="center"> Bienvenue sur le Wiki de NSA (Neuchatel Student Associations) ! </h1>
 
 <p align="center">
-    <img src="https://user-images.githubusercontent.com/1577282/96238833-364a7c80-0f9f-11eb-836f-12cafde956b2.png" width="40%">
+    <img src="https://user-images.githubusercontent.com/1577282/96238833-364a7c80-0f9f-11eb-836f-12cafde956b2.png" width="50%">
 </p>
 
 # Contexte
