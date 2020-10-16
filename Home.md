@@ -23,3 +23,7 @@ Une activité est définie par :
 * Une date et une heure ;
 * Une description de l’activité ;
 * Ouverture tout public ou étudiants uniquement.
+
+# Liens
+
+[Cahier des charges](https://github.com/HE-Arc/NSA/files/5390417/NSA_CdC.pdf)
