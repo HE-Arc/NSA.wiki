@@ -1,7 +1,7 @@
 <h1 align="center"> Bienvenue sur le Wiki de NSA (Neuchatel Student Associations) ! </h1>
 
 <p align="center">
-    <img src="https://user-images.githubusercontent.com/1577282/96238833-364a7c80-0f9f-11eb-836f-12cafde956b2.png" width="50%">
+    <img src="img/logo_mob.png" width="50%">
 </p>
 
 # Contexte
@@ -26,6 +26,6 @@ Une activité est définie par :
 
 # Liens
 
-* [Cahier des charges (.pdf)](https://github.com/HE-Arc/NSA/files/5390417/NSA_CdC.pdf)
+* [Cahier des charges (.pdf)](file/NSA_CdC.pdf)
 * [Maquettes](Maquettes)
 * [Modèles de stockage](Modèles-de-stockage)
